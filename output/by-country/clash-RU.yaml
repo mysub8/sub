@@ -5,12 +5,19 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
-  type: ss
-  server: 130.49.189.158
-  port: 43558
-  cipher: chacha20-ietf-poly1305
-  password: dTCiTFnz/P5Md2FSaBBQGhO5BUxzxfEK15KRrR5d1Ck=
+  type: vless
+  server: 46.243.234.230
+  port: 2053
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: burstwe.net
+  network: ws
+  ws-opts:
+    path: /api/v2/events
+    headers:
+      Host: burstwe.net
 proxy-groups:
 - name: PROXIES
   type: select
