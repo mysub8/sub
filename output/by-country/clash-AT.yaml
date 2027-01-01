@@ -35,7 +35,7 @@ proxies:
   servername: ''
 - name: 🇦🇹 AT 04 - xiaohe
   type: vmess
-  server: 82.110.60.89
+  server: 31.77.117.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -46,8 +46,8 @@ proxies:
   servername: ''
 - name: 🇦🇹 AT 05 - xiaohe
   type: vmess
-  server: 31.77.117.17
-  port: 1270
+  server: 82.110.60.33
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -64,8 +64,8 @@ proxies:
   udp: true
 - name: 🇦🇹 AT 07 - xiaohe
   type: vmess
-  server: 82.110.60.33
-  port: 11371
+  server: 82.110.60.89
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
